@@ -1,1 +1,13 @@
-{"versione": "1.0.0", "commit": "b158ea4", "data": "2026-12-18"}
+{
+  "versione": "1.0.1",
+  "commit": "9e143d9",
+  "data": "2026-12-22",
+  "note": [
+    "RDM: modifica di Label, DMX Address, Personality e Curve dal touch, con verifica",
+    "RDM: Identify dal touch",
+    "SCENE: scelta dei trigger per i 6 pulsanti",
+    "SCENE: cosa suona per universo e universi delle tracce nei pulsanti",
+    "NETWORK: Applica con controllo automatico",
+    "VERSIONE: aggiornamento dal touch"
+  ]
+}
